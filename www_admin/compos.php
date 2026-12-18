@@ -5,10 +5,10 @@ $checkboxen = array(
   "intimetable" => array('short'=>"TIMETABLE",  'long'=>"timetable entry", 'if1'=>"shown",   'if0'=>"hidden",   'adv'=>1, 'desc'=>"Show compo in the timetable"),
   "showauthor"  => array('short'=>"AUTHOR",     'long'=>"author",          'if1'=>"shown",   'if0'=>"hidden",   'adv'=>1, 'desc'=>"Show author on the slide"),
   "screenshot"  => array('short'=>"SCREENSHOT", 'long'=>"screenshot",      'if1'=>"enabled", 'if0'=>"disabled", 'adv'=>1, 'desc'=>"Enable screenshot upload and display"),
-  "hasplatform" => array('short'=>"PLATFORM",   'long'=>"platform field",  'if1'=>"shown",   'if0'=>"hidden",   'adv'=>1, 'desc'=>"Compo open for voting"),
   "uploadopen"  => array('short'=>"UPLOAD",     'long'=>"upload",          'if1'=>"open",    'if0'=>"closed",   'adv'=>0, 'desc'=>"Compo open for uploading entries"),
   "updateopen"  => array('short'=>"EDIT",       'long'=>"editing",         'if1'=>"open",    'if0'=>"closed",   'adv'=>0, 'desc'=>"Compo open for updating entries"),
-  "votingopen"  => array('short'=>"VOTE",       'long'=>"voting",          'if1'=>"open",    'if0'=>"closed",   'adv'=>0, 'desc'=>"Enable platform/option selection combo box"),
+  "votingopen"  => array('short'=>"VOTE",       'long'=>"voting",          'if1'=>"open",    'if0'=>"closed",   'adv'=>0, 'desc'=>"Compo open for voting"),
+  "hasplatform" => array('short'=>"PLATFORM",   'long'=>"platform field",  'if1'=>"shown",   'if0'=>"hidden",   'adv'=>1, 'desc'=>"Enable platform/option selection combo box"),
 );
 
 $adv = intval(@$_GET['adv']);
